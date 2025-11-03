@@ -1,0 +1,42 @@
+.lista-container {
+  font-family: 'Segoe UI', sans-serif;
+  padding: 30px;
+  animation: fadeIn 1s ease-in;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+button {
+  background-color: #007acc;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.paginacion {
+  text-align: center;
+}
+
+.paginacion button {
+  margin: 0 4px;
+  padding: 6px 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
